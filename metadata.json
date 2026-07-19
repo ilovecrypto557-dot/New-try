@@ -1,0 +1,6 @@
+{
+  "name": "Focus Tasks & Goals",
+  "description": "An offline-first task tracker and personal goal optimizer with integrated multi-turn Gemini AI Coach and premium statistics charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
